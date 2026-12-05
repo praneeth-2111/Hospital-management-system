@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# macOS
+.DS_Store
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Testing/cache
+.pytest_cache/
+# Database backups
+*.sql
+*.sql.gz
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local secrets
+.env
+
+*.sqlv
+*.dump
